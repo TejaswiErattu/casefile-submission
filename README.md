@@ -15,7 +15,7 @@ Casefile treats every challenge as a case: collect evidence, test it, reach one 
 | Guard | Plain rules that check every tool call before it runs. Tool output is evidence, never instructions |
 | Report | Writes a timeline with sources after the answer is in, with no extra model calls |
 
-NVIDIA Nemotron 3 Super is the first choice for web research and one of the two clue translators. Models are picked from the live roster at run time.
+NVIDIA Nemotron 3 Super is the first choice for most web research (comparison questions start with Gemini) and one of the two clue translators. Models are picked from the live roster at run time.
 
 ## Files
 
